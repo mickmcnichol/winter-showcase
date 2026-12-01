@@ -122,6 +122,10 @@ body {
   margin: 0px 0px 16px 24px;
 }
 
+.about {
+  display: flow-root;
+}
+
 /* R5: Winner badge (position) */
 .card {
   position:relative;
@@ -142,13 +146,25 @@ body {
    ========================================================== */
 
 /* F1: Header layout */
-
-
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 24px;
+}
 /* F2: Nav links */
-
+.main-nav {
+  display: flex;
+  gap: 24px;
+}
 
 /* F3: Card row */
-
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
 
 /* ==========================================================
    PART 3: GRID
